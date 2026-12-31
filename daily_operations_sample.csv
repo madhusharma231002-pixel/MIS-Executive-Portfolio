@@ -1,0 +1,271 @@
+Report_Date,Department,Daily_Target,Actual_Completed,Pending_Items,Escalations,Review_Status
+2026-10-01,Admissions,24,22,7,1,Reviewed
+2026-10-01,Student Support,50,43,1,0,Reviewed
+2026-10-01,Operations,35,32,3,3,Pending
+2026-10-02,Admissions,24,24,2,0,Reviewed
+2026-10-02,Student Support,50,52,7,0,Reviewed
+2026-10-02,Operations,35,34,5,2,Reviewed
+2026-10-03,Admissions,24,23,5,0,Reviewed
+2026-10-03,Student Support,50,58,5,3,Pending
+2026-10-03,Operations,35,41,0,3,Reviewed
+2026-10-04,Admissions,24,22,1,3,Reviewed
+2026-10-04,Student Support,50,49,2,1,Reviewed
+2026-10-04,Operations,35,36,3,0,Reviewed
+2026-10-05,Admissions,24,28,0,1,Reviewed
+2026-10-05,Student Support,50,44,3,1,Reviewed
+2026-10-05,Operations,35,36,0,3,Reviewed
+2026-10-06,Admissions,24,23,7,4,Reviewed
+2026-10-06,Student Support,50,51,0,1,Reviewed
+2026-10-06,Operations,35,30,0,3,Reviewed
+2026-10-07,Admissions,24,27,7,2,Pending
+2026-10-07,Student Support,50,53,7,0,Reviewed
+2026-10-07,Operations,35,36,7,3,Reviewed
+2026-10-08,Admissions,24,18,0,3,Reviewed
+2026-10-08,Student Support,50,50,2,2,Reviewed
+2026-10-08,Operations,35,47,2,3,Reviewed
+2026-10-09,Admissions,24,26,7,2,Reviewed
+2026-10-09,Student Support,50,45,5,2,Reviewed
+2026-10-09,Operations,35,38,6,1,Reviewed
+2026-10-10,Admissions,24,18,0,4,Reviewed
+2026-10-10,Student Support,50,42,6,4,Reviewed
+2026-10-10,Operations,35,33,1,4,Reviewed
+2026-10-11,Admissions,24,18,6,1,Reviewed
+2026-10-11,Student Support,50,45,7,3,Reviewed
+2026-10-11,Operations,35,41,1,1,Reviewed
+2026-10-12,Admissions,24,26,7,1,Reviewed
+2026-10-12,Student Support,50,57,7,0,Reviewed
+2026-10-12,Operations,35,43,0,3,Pending
+2026-10-13,Admissions,24,23,0,4,Reviewed
+2026-10-13,Student Support,50,48,3,2,Reviewed
+2026-10-13,Operations,35,33,1,4,Reviewed
+2026-10-14,Admissions,24,19,6,4,Reviewed
+2026-10-14,Student Support,50,52,2,4,Reviewed
+2026-10-14,Operations,35,24,6,0,Reviewed
+2026-10-15,Admissions,24,28,7,4,Reviewed
+2026-10-15,Student Support,50,49,7,3,Reviewed
+2026-10-15,Operations,35,38,5,0,Reviewed
+2026-10-16,Admissions,24,18,1,3,Reviewed
+2026-10-16,Student Support,50,43,5,4,Reviewed
+2026-10-16,Operations,35,37,6,3,Reviewed
+2026-10-17,Admissions,24,26,4,2,Reviewed
+2026-10-17,Student Support,50,46,5,4,Reviewed
+2026-10-17,Operations,35,20,5,0,Reviewed
+2026-10-18,Admissions,24,18,1,0,Reviewed
+2026-10-18,Student Support,50,53,0,2,Reviewed
+2026-10-18,Operations,35,27,5,4,Reviewed
+2026-10-19,Admissions,24,20,0,4,Reviewed
+2026-10-19,Student Support,50,43,3,4,Reviewed
+2026-10-19,Operations,35,39,5,3,Reviewed
+2026-10-20,Admissions,24,24,5,4,Reviewed
+2026-10-20,Student Support,50,53,5,4,Pending
+2026-10-20,Operations,35,29,1,4,Reviewed
+2026-10-21,Admissions,24,21,2,1,Reviewed
+2026-10-21,Student Support,50,67,0,1,Reviewed
+2026-10-21,Operations,35,38,5,4,Pending
+2026-10-22,Admissions,24,24,1,4,Reviewed
+2026-10-22,Student Support,50,43,2,0,Reviewed
+2026-10-22,Operations,35,36,4,2,Pending
+2026-10-23,Admissions,24,30,3,2,Reviewed
+2026-10-23,Student Support,50,57,2,1,Reviewed
+2026-10-23,Operations,35,35,1,1,Reviewed
+2026-10-24,Admissions,24,25,7,2,Reviewed
+2026-10-24,Student Support,50,54,0,3,Reviewed
+2026-10-24,Operations,35,38,5,4,Reviewed
+2026-10-25,Admissions,24,23,5,0,Reviewed
+2026-10-25,Student Support,50,55,5,3,Reviewed
+2026-10-25,Operations,35,35,7,1,Reviewed
+2026-10-26,Admissions,24,27,0,0,Reviewed
+2026-10-26,Student Support,50,46,7,2,Reviewed
+2026-10-26,Operations,35,31,1,4,Reviewed
+2026-10-27,Admissions,24,25,3,3,Reviewed
+2026-10-27,Student Support,50,60,5,3,Reviewed
+2026-10-27,Operations,35,32,7,4,Reviewed
+2026-10-28,Admissions,24,25,0,1,Reviewed
+2026-10-28,Student Support,50,46,5,3,Reviewed
+2026-10-28,Operations,35,36,1,3,Reviewed
+2026-10-29,Admissions,24,28,0,1,Reviewed
+2026-10-29,Student Support,50,50,1,3,Reviewed
+2026-10-29,Operations,35,32,2,3,Reviewed
+2026-10-30,Admissions,24,23,7,1,Reviewed
+2026-10-30,Student Support,50,47,5,1,Reviewed
+2026-10-30,Operations,35,22,4,2,Reviewed
+2026-10-31,Admissions,24,15,6,0,Reviewed
+2026-10-31,Student Support,50,58,0,3,Reviewed
+2026-10-31,Operations,35,32,7,0,Reviewed
+2026-11-01,Admissions,24,25,4,4,Pending
+2026-11-01,Student Support,50,50,0,3,Pending
+2026-11-01,Operations,35,38,0,4,Reviewed
+2026-11-02,Admissions,24,23,4,1,Reviewed
+2026-11-02,Student Support,50,52,1,3,Reviewed
+2026-11-02,Operations,35,32,7,0,Reviewed
+2026-11-03,Admissions,24,28,3,1,Reviewed
+2026-11-03,Student Support,50,52,1,3,Reviewed
+2026-11-03,Operations,35,30,1,0,Reviewed
+2026-11-04,Admissions,24,28,6,3,Reviewed
+2026-11-04,Student Support,50,49,7,3,Reviewed
+2026-11-04,Operations,35,27,6,3,Reviewed
+2026-11-05,Admissions,24,33,6,0,Reviewed
+2026-11-05,Student Support,50,48,3,1,Reviewed
+2026-11-05,Operations,35,40,3,0,Reviewed
+2026-11-06,Admissions,24,22,2,2,Reviewed
+2026-11-06,Student Support,50,51,2,1,Reviewed
+2026-11-06,Operations,35,32,4,0,Reviewed
+2026-11-07,Admissions,24,24,6,1,Reviewed
+2026-11-07,Student Support,50,54,7,0,Reviewed
+2026-11-07,Operations,35,30,4,0,Reviewed
+2026-11-08,Admissions,24,21,0,1,Reviewed
+2026-11-08,Student Support,50,38,4,2,Pending
+2026-11-08,Operations,35,42,5,2,Reviewed
+2026-11-09,Admissions,24,20,2,1,Pending
+2026-11-09,Student Support,50,38,2,3,Reviewed
+2026-11-09,Operations,35,38,4,0,Reviewed
+2026-11-10,Admissions,24,22,2,0,Reviewed
+2026-11-10,Student Support,50,34,0,4,Pending
+2026-11-10,Operations,35,34,0,4,Reviewed
+2026-11-11,Admissions,24,22,1,0,Reviewed
+2026-11-11,Student Support,50,45,6,1,Reviewed
+2026-11-11,Operations,35,27,0,0,Reviewed
+2026-11-12,Admissions,24,27,1,4,Reviewed
+2026-11-12,Student Support,50,50,0,2,Reviewed
+2026-11-12,Operations,35,24,4,4,Pending
+2026-11-13,Admissions,24,23,7,2,Pending
+2026-11-13,Student Support,50,63,5,0,Reviewed
+2026-11-13,Operations,35,45,5,4,Pending
+2026-11-14,Admissions,24,15,3,4,Reviewed
+2026-11-14,Student Support,50,55,3,3,Reviewed
+2026-11-14,Operations,35,36,6,3,Reviewed
+2026-11-15,Admissions,24,24,5,0,Reviewed
+2026-11-15,Student Support,50,40,3,1,Reviewed
+2026-11-15,Operations,35,41,1,0,Reviewed
+2026-11-16,Admissions,24,27,3,1,Reviewed
+2026-11-16,Student Support,50,66,1,2,Pending
+2026-11-16,Operations,35,43,5,2,Reviewed
+2026-11-17,Admissions,24,20,5,2,Reviewed
+2026-11-17,Student Support,50,48,1,0,Reviewed
+2026-11-17,Operations,35,38,2,4,Reviewed
+2026-11-18,Admissions,24,25,6,4,Reviewed
+2026-11-18,Student Support,50,51,1,3,Reviewed
+2026-11-18,Operations,35,35,4,1,Reviewed
+2026-11-19,Admissions,24,23,0,3,Reviewed
+2026-11-19,Student Support,50,43,4,0,Reviewed
+2026-11-19,Operations,35,33,0,2,Reviewed
+2026-11-20,Admissions,24,23,6,3,Reviewed
+2026-11-20,Student Support,50,38,1,2,Reviewed
+2026-11-20,Operations,35,38,7,2,Reviewed
+2026-11-21,Admissions,24,26,2,3,Pending
+2026-11-21,Student Support,50,54,2,4,Reviewed
+2026-11-21,Operations,35,34,7,1,Reviewed
+2026-11-22,Admissions,24,22,6,3,Reviewed
+2026-11-22,Student Support,50,46,6,2,Reviewed
+2026-11-22,Operations,35,26,3,0,Reviewed
+2026-11-23,Admissions,24,22,5,0,Pending
+2026-11-23,Student Support,50,38,0,2,Pending
+2026-11-23,Operations,35,38,1,2,Pending
+2026-11-24,Admissions,24,16,1,1,Reviewed
+2026-11-24,Student Support,50,50,7,3,Reviewed
+2026-11-24,Operations,35,31,7,3,Reviewed
+2026-11-25,Admissions,24,25,0,0,Reviewed
+2026-11-25,Student Support,50,46,0,2,Reviewed
+2026-11-25,Operations,35,38,6,0,Reviewed
+2026-11-26,Admissions,24,17,5,2,Reviewed
+2026-11-26,Student Support,50,53,7,3,Reviewed
+2026-11-26,Operations,35,32,0,3,Reviewed
+2026-11-27,Admissions,24,23,1,4,Reviewed
+2026-11-27,Student Support,50,44,2,4,Reviewed
+2026-11-27,Operations,35,31,4,2,Reviewed
+2026-11-28,Admissions,24,24,2,0,Reviewed
+2026-11-28,Student Support,50,47,4,3,Reviewed
+2026-11-28,Operations,35,28,0,4,Reviewed
+2026-11-29,Admissions,24,25,1,1,Reviewed
+2026-11-29,Student Support,50,50,0,4,Reviewed
+2026-11-29,Operations,35,44,1,2,Reviewed
+2026-11-30,Admissions,24,31,0,4,Reviewed
+2026-11-30,Student Support,50,40,4,3,Reviewed
+2026-11-30,Operations,35,29,5,3,Reviewed
+2026-12-01,Admissions,24,28,4,3,Reviewed
+2026-12-01,Student Support,50,63,2,3,Reviewed
+2026-12-01,Operations,35,39,4,2,Reviewed
+2026-12-02,Admissions,24,29,0,0,Reviewed
+2026-12-02,Student Support,50,41,6,2,Reviewed
+2026-12-02,Operations,35,36,5,4,Reviewed
+2026-12-03,Admissions,24,20,3,4,Reviewed
+2026-12-03,Student Support,50,49,4,2,Reviewed
+2026-12-03,Operations,35,31,6,4,Reviewed
+2026-12-04,Admissions,24,21,7,1,Pending
+2026-12-04,Student Support,50,42,6,4,Reviewed
+2026-12-04,Operations,35,31,2,0,Reviewed
+2026-12-05,Admissions,24,28,6,2,Reviewed
+2026-12-05,Student Support,50,58,3,2,Reviewed
+2026-12-05,Operations,35,34,7,0,Reviewed
+2026-12-06,Admissions,24,18,5,1,Reviewed
+2026-12-06,Student Support,50,63,7,3,Reviewed
+2026-12-06,Operations,35,42,6,0,Pending
+2026-12-07,Admissions,24,23,4,3,Reviewed
+2026-12-07,Student Support,50,53,5,0,Reviewed
+2026-12-07,Operations,35,35,6,3,Reviewed
+2026-12-08,Admissions,24,16,3,3,Reviewed
+2026-12-08,Student Support,50,53,1,4,Reviewed
+2026-12-08,Operations,35,32,4,0,Reviewed
+2026-12-09,Admissions,24,22,7,1,Reviewed
+2026-12-09,Student Support,50,50,0,0,Reviewed
+2026-12-09,Operations,35,24,5,4,Reviewed
+2026-12-10,Admissions,24,22,3,3,Reviewed
+2026-12-10,Student Support,50,56,5,1,Reviewed
+2026-12-10,Operations,35,38,5,0,Reviewed
+2026-12-11,Admissions,24,23,7,2,Reviewed
+2026-12-11,Student Support,50,53,3,1,Reviewed
+2026-12-11,Operations,35,30,3,2,Reviewed
+2026-12-12,Admissions,24,25,2,3,Reviewed
+2026-12-12,Student Support,50,39,2,0,Reviewed
+2026-12-12,Operations,35,30,6,1,Reviewed
+2026-12-13,Admissions,24,21,5,0,Pending
+2026-12-13,Student Support,50,52,3,3,Reviewed
+2026-12-13,Operations,35,31,5,1,Reviewed
+2026-12-14,Admissions,24,18,2,4,Reviewed
+2026-12-14,Student Support,50,48,6,4,Reviewed
+2026-12-14,Operations,35,27,0,0,Reviewed
+2026-12-15,Admissions,24,20,4,4,Reviewed
+2026-12-15,Student Support,50,51,4,4,Reviewed
+2026-12-15,Operations,35,35,3,3,Reviewed
+2026-12-16,Admissions,24,24,3,3,Reviewed
+2026-12-16,Student Support,50,48,1,4,Reviewed
+2026-12-16,Operations,35,26,4,1,Reviewed
+2026-12-17,Admissions,24,25,6,4,Reviewed
+2026-12-17,Student Support,50,54,0,0,Reviewed
+2026-12-17,Operations,35,33,4,0,Reviewed
+2026-12-18,Admissions,24,25,0,0,Pending
+2026-12-18,Student Support,50,62,7,1,Pending
+2026-12-18,Operations,35,40,1,1,Reviewed
+2026-12-19,Admissions,24,21,0,4,Reviewed
+2026-12-19,Student Support,50,52,4,3,Reviewed
+2026-12-19,Operations,35,31,4,2,Reviewed
+2026-12-20,Admissions,24,17,4,0,Reviewed
+2026-12-20,Student Support,50,55,1,4,Reviewed
+2026-12-20,Operations,35,33,6,4,Reviewed
+2026-12-21,Admissions,24,25,7,0,Reviewed
+2026-12-21,Student Support,50,59,4,2,Reviewed
+2026-12-21,Operations,35,32,3,3,Pending
+2026-12-22,Admissions,24,26,4,4,Reviewed
+2026-12-22,Student Support,50,41,1,3,Reviewed
+2026-12-22,Operations,35,32,2,1,Reviewed
+2026-12-23,Admissions,24,23,0,0,Reviewed
+2026-12-23,Student Support,50,48,6,2,Reviewed
+2026-12-23,Operations,35,34,6,0,Reviewed
+2026-12-24,Admissions,24,25,0,4,Reviewed
+2026-12-24,Student Support,50,44,2,3,Reviewed
+2026-12-24,Operations,35,33,3,4,Pending
+2026-12-25,Admissions,24,27,0,0,Reviewed
+2026-12-25,Student Support,50,61,7,3,Reviewed
+2026-12-25,Operations,35,33,4,0,Reviewed
+2026-12-26,Admissions,24,23,0,2,Reviewed
+2026-12-26,Student Support,50,52,0,4,Reviewed
+2026-12-26,Operations,35,34,0,0,Reviewed
+2026-12-27,Admissions,24,22,4,4,Reviewed
+2026-12-27,Student Support,50,37,7,2,Reviewed
+2026-12-27,Operations,35,38,3,0,Reviewed
+2026-12-28,Admissions,24,28,4,4,Pending
+2026-12-28,Student Support,50,65,3,0,Reviewed
+2026-12-28,Operations,35,32,4,3,Pending
+2026-12-29,Admissions,24,33,5,1,Reviewed
+2026-12-29,Student Support,50,52,4,0,Reviewed
+2026-12-29,Operations,35,33,6,4,Pending

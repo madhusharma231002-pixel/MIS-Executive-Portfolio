@@ -1,0 +1,651 @@
+Lead_ID,Lead_Date,Lead_Source,Course,Counsellor,Lead_Status,Course_Fee_INR,Follow_Up_Count,Region
+LEAD-0001,2026-10-07,Walk-in,Digital Marketing,Meera,Admitted,25000,1,Haryana
+LEAD-0002,2026-11-15,Referral,Business Analytics,Diya,New,25000,5,Other
+LEAD-0003,2026-12-20,Walk-in,Business Analytics,Aarav,Admitted,30000,7,Other
+LEAD-0004,2026-09-26,Justdial,Business Analytics,Diya,Contacted,35000,2,Delhi NCR
+LEAD-0005,2026-10-26,Justdial,Digital Marketing,Diya,Counselling Scheduled,18000,5,Other
+LEAD-0006,2026-10-23,Justdial,Data Analytics,Rohan,Counselling Completed,22000,5,Other
+LEAD-0007,2026-12-17,Referral,Web Development,Kabir,Contacted,18000,6,Delhi NCR
+LEAD-0008,2026-09-23,Google Ads,Web Development,Diya,Counselling Completed,25000,4,Haryana
+LEAD-0009,2026-12-22,Google Ads,Web Development,Aarav,Admitted,22000,2,Delhi NCR
+LEAD-0010,2026-09-02,Google Ads,Data Analytics,Meera,Admitted,40000,3,Uttar Pradesh
+LEAD-0011,2026-12-25,Meta Ads,Data Analytics,Rohan,Contacted,30000,5,Delhi NCR
+LEAD-0012,2026-09-02,Website,Web Development,Meera,Admitted,40000,4,Delhi NCR
+LEAD-0013,2026-10-11,Referral,Web Development,Diya,Follow-up,22000,1,Haryana
+LEAD-0014,2026-09-02,Referral,Data Analytics,Diya,Follow-up,25000,5,Uttar Pradesh
+LEAD-0015,2026-09-28,Referral,Web Development,Aarav,Contacted,18000,3,Other
+LEAD-0016,2026-11-15,Justdial,Web Development,Diya,Contacted,30000,5,Delhi NCR
+LEAD-0017,2026-10-20,Meta Ads,Python Programming,Diya,Admitted,25000,7,Haryana
+LEAD-0018,2026-12-06,Walk-in,Data Analytics,Rohan,New,35000,6,Delhi NCR
+LEAD-0019,2026-12-17,Walk-in,Digital Marketing,Diya,Not Interested,22000,5,Haryana
+LEAD-0020,2026-11-16,Referral,Web Development,Diya,Not Interested,40000,3,Delhi NCR
+LEAD-0021,2026-12-24,Justdial,Web Development,Kabir,Contacted,22000,7,Delhi NCR
+LEAD-0022,2026-12-20,Referral,Web Development,Aarav,New,35000,7,Haryana
+LEAD-0023,2026-11-28,Walk-in,Digital Marketing,Rohan,Contacted,30000,6,Other
+LEAD-0024,2026-09-14,Website,Web Development,Rohan,New,25000,1,Delhi NCR
+LEAD-0025,2026-10-03,Referral,Data Analytics,Kabir,Admitted,18000,3,Uttar Pradesh
+LEAD-0026,2026-11-11,Google Ads,Digital Marketing,Diya,New,35000,6,Uttar Pradesh
+LEAD-0027,2026-11-03,Referral,Digital Marketing,Aarav,Admitted,35000,5,Uttar Pradesh
+LEAD-0028,2026-12-24,Walk-in,Data Analytics,Meera,Not Interested,25000,7,Other
+LEAD-0029,2026-10-13,Walk-in,Python Programming,Diya,Admitted,25000,4,Uttar Pradesh
+LEAD-0030,2026-11-04,Walk-in,Web Development,Aarav,New,40000,3,Uttar Pradesh
+LEAD-0031,2026-09-08,Justdial,Digital Marketing,Diya,Contacted,18000,4,Other
+LEAD-0032,2026-09-04,Referral,Business Analytics,Meera,Admitted,25000,3,Other
+LEAD-0033,2026-11-03,Website,Business Analytics,Aarav,Counselling Scheduled,18000,5,Other
+LEAD-0034,2026-10-14,Referral,Digital Marketing,Diya,Counselling Scheduled,18000,3,Other
+LEAD-0035,2026-10-18,Website,Web Development,Meera,Contacted,35000,7,Haryana
+LEAD-0036,2026-12-06,Meta Ads,Digital Marketing,Diya,Counselling Scheduled,40000,2,Uttar Pradesh
+LEAD-0037,2026-10-19,Google Ads,Data Analytics,Diya,New,18000,3,Uttar Pradesh
+LEAD-0038,2026-10-20,Walk-in,Data Analytics,Diya,New,18000,5,Other
+LEAD-0039,2026-11-15,Meta Ads,Digital Marketing,Rohan,Counselling Completed,35000,4,Delhi NCR
+LEAD-0040,2026-10-15,Justdial,Web Development,Aarav,Not Interested,25000,1,Haryana
+LEAD-0041,2026-09-15,Website,Digital Marketing,Kabir,New,30000,3,Haryana
+LEAD-0042,2026-10-17,Google Ads,Web Development,Kabir,Contacted,40000,2,Uttar Pradesh
+LEAD-0043,2026-10-30,Justdial,Web Development,Meera,Contacted,22000,3,Uttar Pradesh
+LEAD-0044,2026-12-21,Walk-in,Python Programming,Meera,Contacted,35000,5,Other
+LEAD-0045,2026-09-17,Referral,Web Development,Meera,Contacted,22000,2,Other
+LEAD-0046,2026-09-22,Google Ads,Python Programming,Diya,Counselling Scheduled,18000,7,Uttar Pradesh
+LEAD-0047,2026-09-24,Google Ads,Business Analytics,Diya,Contacted,18000,4,Other
+LEAD-0048,2026-11-30,Referral,Digital Marketing,Meera,Follow-up,30000,7,Uttar Pradesh
+LEAD-0049,2026-11-15,Google Ads,Web Development,Rohan,Follow-up,18000,6,Haryana
+LEAD-0050,2026-10-10,Meta Ads,Python Programming,Meera,Follow-up,22000,5,Delhi NCR
+LEAD-0051,2026-11-11,Justdial,Web Development,Diya,Contacted,30000,6,Haryana
+LEAD-0052,2026-12-05,Referral,Data Analytics,Aarav,New,22000,4,Uttar Pradesh
+LEAD-0053,2026-12-19,Justdial,Data Analytics,Diya,Counselling Scheduled,25000,1,Other
+LEAD-0054,2026-09-13,Meta Ads,Data Analytics,Aarav,Contacted,35000,2,Haryana
+LEAD-0055,2026-09-11,Google Ads,Business Analytics,Kabir,Counselling Completed,22000,3,Uttar Pradesh
+LEAD-0056,2026-10-02,Website,Business Analytics,Aarav,Counselling Scheduled,40000,1,Haryana
+LEAD-0057,2026-09-25,Referral,Digital Marketing,Kabir,Follow-up,22000,4,Delhi NCR
+LEAD-0058,2026-10-12,Walk-in,Business Analytics,Diya,Contacted,30000,6,Uttar Pradesh
+LEAD-0059,2026-11-27,Walk-in,Digital Marketing,Kabir,Contacted,25000,3,Other
+LEAD-0060,2026-11-27,Justdial,Python Programming,Diya,Counselling Scheduled,18000,4,Uttar Pradesh
+LEAD-0061,2026-11-02,Website,Digital Marketing,Kabir,Counselling Completed,35000,3,Delhi NCR
+LEAD-0062,2026-11-22,Walk-in,Data Analytics,Meera,Admitted,40000,4,Other
+LEAD-0063,2026-09-23,Referral,Python Programming,Kabir,Contacted,40000,1,Uttar Pradesh
+LEAD-0064,2026-11-02,Walk-in,Digital Marketing,Aarav,Contacted,40000,2,Delhi NCR
+LEAD-0065,2026-11-09,Walk-in,Python Programming,Rohan,Counselling Scheduled,35000,7,Delhi NCR
+LEAD-0066,2026-11-26,Walk-in,Web Development,Meera,Counselling Completed,30000,6,Uttar Pradesh
+LEAD-0067,2026-12-28,Walk-in,Business Analytics,Rohan,Follow-up,40000,6,Other
+LEAD-0068,2026-12-21,Walk-in,Data Analytics,Diya,Contacted,18000,7,Delhi NCR
+LEAD-0069,2026-11-20,Referral,Web Development,Aarav,Not Interested,40000,1,Uttar Pradesh
+LEAD-0070,2026-12-02,Walk-in,Data Analytics,Aarav,Counselling Scheduled,40000,4,Haryana
+LEAD-0071,2026-11-24,Google Ads,Business Analytics,Meera,Not Interested,30000,5,Haryana
+LEAD-0072,2026-09-17,Meta Ads,Digital Marketing,Aarav,Contacted,25000,1,Other
+LEAD-0073,2026-11-09,Walk-in,Data Analytics,Meera,Contacted,25000,4,Uttar Pradesh
+LEAD-0074,2026-09-28,Justdial,Digital Marketing,Meera,Contacted,35000,3,Uttar Pradesh
+LEAD-0075,2026-10-08,Google Ads,Business Analytics,Meera,Contacted,25000,7,Haryana
+LEAD-0076,2026-09-07,Referral,Digital Marketing,Kabir,Counselling Scheduled,30000,3,Delhi NCR
+LEAD-0077,2026-09-21,Website,Business Analytics,Kabir,Contacted,30000,7,Other
+LEAD-0078,2026-11-29,Justdial,Python Programming,Rohan,Contacted,30000,3,Haryana
+LEAD-0079,2026-09-08,Walk-in,Digital Marketing,Rohan,Contacted,35000,3,Uttar Pradesh
+LEAD-0080,2026-12-02,Google Ads,Digital Marketing,Aarav,New,25000,6,Other
+LEAD-0081,2026-09-11,Website,Python Programming,Meera,New,25000,2,Other
+LEAD-0082,2026-12-21,Justdial,Data Analytics,Kabir,Contacted,35000,7,Other
+LEAD-0083,2026-09-01,Google Ads,Data Analytics,Kabir,Not Interested,25000,1,Other
+LEAD-0084,2026-10-16,Walk-in,Business Analytics,Kabir,Counselling Completed,22000,2,Other
+LEAD-0085,2026-10-01,Walk-in,Data Analytics,Rohan,Counselling Completed,30000,5,Haryana
+LEAD-0086,2026-09-08,Google Ads,Business Analytics,Meera,Counselling Completed,25000,7,Uttar Pradesh
+LEAD-0087,2026-09-08,Google Ads,Data Analytics,Rohan,Admitted,18000,4,Other
+LEAD-0088,2026-09-19,Referral,Web Development,Aarav,Follow-up,30000,5,Uttar Pradesh
+LEAD-0089,2026-09-05,Google Ads,Digital Marketing,Meera,Contacted,18000,2,Delhi NCR
+LEAD-0090,2026-11-08,Google Ads,Web Development,Kabir,New,40000,1,Other
+LEAD-0091,2026-09-04,Meta Ads,Data Analytics,Aarav,Counselling Scheduled,40000,5,Uttar Pradesh
+LEAD-0092,2026-10-15,Referral,Digital Marketing,Meera,Counselling Scheduled,35000,3,Other
+LEAD-0093,2026-09-13,Google Ads,Digital Marketing,Aarav,Counselling Completed,18000,6,Delhi NCR
+LEAD-0094,2026-10-13,Walk-in,Digital Marketing,Rohan,Not Interested,30000,6,Uttar Pradesh
+LEAD-0095,2026-09-01,Referral,Web Development,Diya,Admitted,30000,6,Haryana
+LEAD-0096,2026-09-10,Referral,Business Analytics,Rohan,Counselling Scheduled,25000,5,Haryana
+LEAD-0097,2026-11-24,Walk-in,Data Analytics,Kabir,Counselling Completed,18000,3,Other
+LEAD-0098,2026-10-01,Justdial,Python Programming,Aarav,New,18000,6,Uttar Pradesh
+LEAD-0099,2026-11-30,Website,Web Development,Meera,Follow-up,18000,6,Delhi NCR
+LEAD-0100,2026-09-13,Justdial,Python Programming,Rohan,Counselling Scheduled,30000,2,Haryana
+LEAD-0101,2026-10-12,Justdial,Data Analytics,Aarav,Not Interested,30000,6,Delhi NCR
+LEAD-0102,2026-09-23,Website,Digital Marketing,Diya,Follow-up,30000,2,Delhi NCR
+LEAD-0103,2026-09-07,Justdial,Digital Marketing,Aarav,Contacted,22000,1,Uttar Pradesh
+LEAD-0104,2026-12-26,Referral,Business Analytics,Meera,Admitted,25000,7,Delhi NCR
+LEAD-0105,2026-12-18,Referral,Web Development,Diya,Counselling Completed,22000,3,Uttar Pradesh
+LEAD-0106,2026-11-19,Referral,Python Programming,Aarav,Counselling Completed,25000,6,Haryana
+LEAD-0107,2026-11-28,Referral,Python Programming,Meera,Admitted,25000,1,Uttar Pradesh
+LEAD-0108,2026-11-19,Google Ads,Data Analytics,Kabir,Admitted,30000,4,Uttar Pradesh
+LEAD-0109,2026-11-12,Walk-in,Web Development,Kabir,Follow-up,30000,7,Uttar Pradesh
+LEAD-0110,2026-11-03,Referral,Digital Marketing,Aarav,Counselling Completed,40000,6,Delhi NCR
+LEAD-0111,2026-11-19,Meta Ads,Business Analytics,Aarav,Counselling Completed,25000,2,Other
+LEAD-0112,2026-09-19,Meta Ads,Web Development,Aarav,Follow-up,22000,2,Uttar Pradesh
+LEAD-0113,2026-12-03,Meta Ads,Business Analytics,Diya,Contacted,40000,3,Haryana
+LEAD-0114,2026-11-06,Justdial,Data Analytics,Kabir,Contacted,30000,3,Delhi NCR
+LEAD-0115,2026-10-04,Website,Data Analytics,Diya,Counselling Completed,22000,2,Haryana
+LEAD-0116,2026-11-20,Referral,Python Programming,Aarav,Follow-up,25000,7,Other
+LEAD-0117,2026-10-10,Google Ads,Digital Marketing,Kabir,Counselling Completed,40000,3,Delhi NCR
+LEAD-0118,2026-10-15,Website,Business Analytics,Aarav,Follow-up,30000,5,Haryana
+LEAD-0119,2026-12-23,Referral,Python Programming,Kabir,Not Interested,22000,2,Uttar Pradesh
+LEAD-0120,2026-09-05,Walk-in,Business Analytics,Aarav,New,40000,5,Other
+LEAD-0121,2026-10-17,Meta Ads,Data Analytics,Aarav,Contacted,35000,2,Delhi NCR
+LEAD-0122,2026-11-02,Walk-in,Business Analytics,Meera,Admitted,25000,3,Haryana
+LEAD-0123,2026-12-19,Website,Web Development,Rohan,Follow-up,30000,1,Delhi NCR
+LEAD-0124,2026-10-01,Meta Ads,Python Programming,Aarav,Contacted,35000,6,Delhi NCR
+LEAD-0125,2026-09-02,Google Ads,Data Analytics,Kabir,Not Interested,18000,1,Other
+LEAD-0126,2026-11-25,Meta Ads,Web Development,Aarav,Counselling Scheduled,22000,3,Delhi NCR
+LEAD-0127,2026-10-18,Meta Ads,Digital Marketing,Meera,Counselling Scheduled,30000,4,Delhi NCR
+LEAD-0128,2026-11-20,Justdial,Data Analytics,Aarav,Contacted,25000,5,Delhi NCR
+LEAD-0129,2026-12-19,Referral,Web Development,Aarav,Counselling Completed,40000,6,Delhi NCR
+LEAD-0130,2026-09-26,Website,Data Analytics,Diya,Not Interested,40000,7,Haryana
+LEAD-0131,2026-10-05,Justdial,Digital Marketing,Diya,Contacted,40000,5,Delhi NCR
+LEAD-0132,2026-09-16,Google Ads,Digital Marketing,Meera,Contacted,30000,6,Delhi NCR
+LEAD-0133,2026-10-09,Justdial,Digital Marketing,Diya,Contacted,35000,4,Uttar Pradesh
+LEAD-0134,2026-12-09,Referral,Python Programming,Kabir,Not Interested,30000,5,Other
+LEAD-0135,2026-11-06,Referral,Python Programming,Rohan,Contacted,25000,2,Delhi NCR
+LEAD-0136,2026-09-13,Website,Digital Marketing,Rohan,Not Interested,22000,1,Other
+LEAD-0137,2026-09-04,Website,Data Analytics,Meera,Follow-up,22000,7,Other
+LEAD-0138,2026-09-26,Meta Ads,Python Programming,Diya,New,35000,6,Delhi NCR
+LEAD-0139,2026-11-29,Walk-in,Digital Marketing,Kabir,Admitted,40000,1,Other
+LEAD-0140,2026-09-24,Walk-in,Web Development,Rohan,Counselling Completed,25000,6,Other
+LEAD-0141,2026-12-17,Website,Business Analytics,Aarav,Counselling Completed,35000,5,Haryana
+LEAD-0142,2026-10-10,Walk-in,Python Programming,Kabir,Not Interested,35000,2,Haryana
+LEAD-0143,2026-10-16,Walk-in,Business Analytics,Diya,Counselling Completed,35000,6,Uttar Pradesh
+LEAD-0144,2026-10-09,Website,Web Development,Kabir,Admitted,22000,7,Haryana
+LEAD-0145,2026-11-12,Meta Ads,Web Development,Aarav,Counselling Scheduled,25000,6,Haryana
+LEAD-0146,2026-09-21,Google Ads,Web Development,Rohan,Follow-up,35000,2,Uttar Pradesh
+LEAD-0147,2026-12-24,Referral,Digital Marketing,Kabir,Counselling Completed,25000,7,Haryana
+LEAD-0148,2026-11-07,Walk-in,Python Programming,Kabir,Contacted,35000,7,Delhi NCR
+LEAD-0149,2026-12-04,Justdial,Python Programming,Diya,Counselling Completed,25000,4,Other
+LEAD-0150,2026-11-24,Meta Ads,Digital Marketing,Aarav,Contacted,22000,2,Uttar Pradesh
+LEAD-0151,2026-11-03,Meta Ads,Data Analytics,Rohan,Follow-up,35000,7,Delhi NCR
+LEAD-0152,2026-09-26,Walk-in,Digital Marketing,Rohan,Admitted,35000,6,Haryana
+LEAD-0153,2026-12-19,Meta Ads,Python Programming,Aarav,Follow-up,30000,1,Delhi NCR
+LEAD-0154,2026-12-06,Website,Python Programming,Kabir,New,35000,2,Uttar Pradesh
+LEAD-0155,2026-12-13,Meta Ads,Python Programming,Meera,Contacted,30000,7,Delhi NCR
+LEAD-0156,2026-12-29,Walk-in,Digital Marketing,Aarav,Counselling Completed,18000,1,Haryana
+LEAD-0157,2026-11-06,Referral,Data Analytics,Rohan,Admitted,18000,6,Haryana
+LEAD-0158,2026-12-17,Meta Ads,Web Development,Rohan,Contacted,22000,6,Haryana
+LEAD-0159,2026-10-11,Referral,Business Analytics,Diya,Contacted,30000,5,Delhi NCR
+LEAD-0160,2026-12-06,Website,Digital Marketing,Diya,Admitted,40000,3,Haryana
+LEAD-0161,2026-12-29,Meta Ads,Business Analytics,Aarav,Not Interested,35000,7,Delhi NCR
+LEAD-0162,2026-12-05,Google Ads,Data Analytics,Diya,Counselling Scheduled,40000,4,Uttar Pradesh
+LEAD-0163,2026-09-08,Google Ads,Digital Marketing,Diya,Contacted,25000,1,Haryana
+LEAD-0164,2026-11-06,Google Ads,Python Programming,Diya,Counselling Scheduled,30000,5,Other
+LEAD-0165,2026-09-11,Walk-in,Business Analytics,Meera,Contacted,35000,7,Other
+LEAD-0166,2026-12-01,Website,Web Development,Diya,Counselling Completed,18000,1,Delhi NCR
+LEAD-0167,2026-10-17,Website,Data Analytics,Meera,Counselling Scheduled,35000,6,Delhi NCR
+LEAD-0168,2026-12-08,Justdial,Data Analytics,Kabir,Admitted,22000,2,Haryana
+LEAD-0169,2026-10-16,Justdial,Business Analytics,Rohan,Not Interested,22000,5,Delhi NCR
+LEAD-0170,2026-09-30,Google Ads,Digital Marketing,Aarav,Admitted,18000,3,Delhi NCR
+LEAD-0171,2026-10-11,Meta Ads,Data Analytics,Aarav,New,22000,6,Other
+LEAD-0172,2026-10-04,Justdial,Web Development,Rohan,Counselling Completed,25000,7,Other
+LEAD-0173,2026-12-20,Meta Ads,Digital Marketing,Diya,Follow-up,35000,3,Haryana
+LEAD-0174,2026-12-05,Referral,Business Analytics,Rohan,Contacted,22000,2,Other
+LEAD-0175,2026-11-03,Walk-in,Digital Marketing,Diya,Contacted,18000,2,Other
+LEAD-0176,2026-12-02,Referral,Web Development,Meera,Contacted,22000,1,Uttar Pradesh
+LEAD-0177,2026-09-14,Meta Ads,Web Development,Kabir,Counselling Scheduled,18000,3,Delhi NCR
+LEAD-0178,2026-10-11,Google Ads,Python Programming,Meera,New,30000,1,Delhi NCR
+LEAD-0179,2026-09-18,Meta Ads,Digital Marketing,Meera,Counselling Completed,25000,7,Other
+LEAD-0180,2026-09-24,Justdial,Python Programming,Meera,Not Interested,40000,6,Delhi NCR
+LEAD-0181,2026-09-25,Meta Ads,Data Analytics,Diya,Counselling Scheduled,22000,7,Other
+LEAD-0182,2026-11-06,Justdial,Python Programming,Meera,Not Interested,22000,1,Uttar Pradesh
+LEAD-0183,2026-10-17,Justdial,Web Development,Rohan,Follow-up,30000,1,Uttar Pradesh
+LEAD-0184,2026-10-23,Justdial,Business Analytics,Kabir,Follow-up,25000,2,Haryana
+LEAD-0185,2026-12-25,Walk-in,Python Programming,Aarav,Admitted,22000,4,Other
+LEAD-0186,2026-12-23,Google Ads,Web Development,Meera,Admitted,35000,3,Other
+LEAD-0187,2026-11-24,Website,Digital Marketing,Meera,Not Interested,22000,1,Other
+LEAD-0188,2026-11-03,Website,Digital Marketing,Diya,Contacted,30000,5,Haryana
+LEAD-0189,2026-11-27,Referral,Digital Marketing,Aarav,Admitted,18000,1,Uttar Pradesh
+LEAD-0190,2026-09-02,Walk-in,Python Programming,Diya,Counselling Completed,30000,6,Haryana
+LEAD-0191,2026-09-09,Walk-in,Business Analytics,Rohan,Not Interested,18000,6,Haryana
+LEAD-0192,2026-09-01,Referral,Business Analytics,Rohan,Follow-up,18000,5,Haryana
+LEAD-0193,2026-12-25,Referral,Business Analytics,Aarav,New,35000,5,Uttar Pradesh
+LEAD-0194,2026-10-24,Justdial,Digital Marketing,Kabir,Admitted,30000,5,Haryana
+LEAD-0195,2026-10-07,Walk-in,Data Analytics,Kabir,Follow-up,18000,5,Delhi NCR
+LEAD-0196,2026-12-17,Website,Data Analytics,Aarav,New,25000,4,Uttar Pradesh
+LEAD-0197,2026-11-01,Walk-in,Python Programming,Rohan,Not Interested,25000,5,Other
+LEAD-0198,2026-12-21,Google Ads,Web Development,Aarav,Contacted,30000,7,Uttar Pradesh
+LEAD-0199,2026-12-26,Justdial,Business Analytics,Aarav,Counselling Scheduled,22000,6,Other
+LEAD-0200,2026-11-12,Justdial,Python Programming,Rohan,New,25000,6,Uttar Pradesh
+LEAD-0201,2026-11-04,Referral,Data Analytics,Rohan,Counselling Completed,35000,5,Other
+LEAD-0202,2026-11-14,Website,Data Analytics,Aarav,Admitted,25000,6,Delhi NCR
+LEAD-0203,2026-10-27,Justdial,Web Development,Rohan,Counselling Scheduled,25000,3,Delhi NCR
+LEAD-0204,2026-12-23,Walk-in,Digital Marketing,Rohan,Admitted,35000,5,Other
+LEAD-0205,2026-11-21,Google Ads,Business Analytics,Meera,Follow-up,22000,7,Delhi NCR
+LEAD-0206,2026-10-25,Referral,Python Programming,Meera,Admitted,35000,7,Haryana
+LEAD-0207,2026-11-10,Walk-in,Business Analytics,Diya,Counselling Completed,35000,5,Other
+LEAD-0208,2026-12-11,Justdial,Business Analytics,Meera,New,18000,5,Haryana
+LEAD-0209,2026-12-13,Meta Ads,Data Analytics,Aarav,Contacted,22000,6,Haryana
+LEAD-0210,2026-09-20,Meta Ads,Web Development,Diya,New,35000,5,Uttar Pradesh
+LEAD-0211,2026-11-01,Google Ads,Web Development,Aarav,Contacted,30000,7,Uttar Pradesh
+LEAD-0212,2026-12-20,Walk-in,Web Development,Rohan,Contacted,18000,4,Delhi NCR
+LEAD-0213,2026-11-16,Justdial,Business Analytics,Aarav,Counselling Completed,30000,4,Delhi NCR
+LEAD-0214,2026-12-29,Meta Ads,Business Analytics,Rohan,Follow-up,18000,5,Haryana
+LEAD-0215,2026-09-21,Walk-in,Digital Marketing,Rohan,New,30000,2,Haryana
+LEAD-0216,2026-10-01,Google Ads,Web Development,Meera,Admitted,30000,6,Haryana
+LEAD-0217,2026-09-30,Referral,Business Analytics,Diya,Admitted,35000,5,Delhi NCR
+LEAD-0218,2026-10-29,Justdial,Python Programming,Aarav,New,18000,2,Uttar Pradesh
+LEAD-0219,2026-12-06,Walk-in,Python Programming,Meera,Counselling Scheduled,18000,6,Haryana
+LEAD-0220,2026-11-23,Justdial,Digital Marketing,Kabir,Counselling Scheduled,35000,2,Uttar Pradesh
+LEAD-0221,2026-12-04,Justdial,Web Development,Meera,Follow-up,35000,5,Delhi NCR
+LEAD-0222,2026-10-15,Google Ads,Business Analytics,Meera,New,22000,5,Other
+LEAD-0223,2026-11-27,Google Ads,Python Programming,Rohan,Counselling Completed,40000,3,Delhi NCR
+LEAD-0224,2026-11-25,Google Ads,Python Programming,Diya,Admitted,22000,5,Delhi NCR
+LEAD-0225,2026-09-28,Google Ads,Web Development,Aarav,Counselling Scheduled,22000,5,Delhi NCR
+LEAD-0226,2026-11-04,Walk-in,Python Programming,Aarav,Follow-up,22000,6,Delhi NCR
+LEAD-0227,2026-10-26,Walk-in,Business Analytics,Aarav,New,22000,6,Other
+LEAD-0228,2026-10-12,Website,Digital Marketing,Kabir,Counselling Scheduled,40000,4,Haryana
+LEAD-0229,2026-09-08,Walk-in,Python Programming,Rohan,Follow-up,18000,2,Other
+LEAD-0230,2026-11-13,Justdial,Business Analytics,Aarav,Counselling Scheduled,18000,7,Haryana
+LEAD-0231,2026-11-12,Justdial,Business Analytics,Aarav,Counselling Scheduled,40000,2,Delhi NCR
+LEAD-0232,2026-11-12,Website,Web Development,Rohan,Not Interested,22000,4,Other
+LEAD-0233,2026-12-20,Google Ads,Business Analytics,Meera,Follow-up,30000,6,Delhi NCR
+LEAD-0234,2026-09-05,Meta Ads,Data Analytics,Rohan,Contacted,18000,3,Uttar Pradesh
+LEAD-0235,2026-11-06,Justdial,Business Analytics,Rohan,Follow-up,22000,6,Uttar Pradesh
+LEAD-0236,2026-12-02,Website,Data Analytics,Aarav,Follow-up,25000,5,Delhi NCR
+LEAD-0237,2026-11-30,Justdial,Data Analytics,Meera,Admitted,18000,6,Haryana
+LEAD-0238,2026-11-18,Google Ads,Web Development,Diya,Admitted,30000,7,Haryana
+LEAD-0239,2026-12-08,Referral,Digital Marketing,Diya,New,30000,5,Uttar Pradesh
+LEAD-0240,2026-11-13,Justdial,Business Analytics,Rohan,Admitted,35000,6,Haryana
+LEAD-0241,2026-12-18,Website,Web Development,Rohan,Counselling Scheduled,30000,7,Other
+LEAD-0242,2026-10-03,Referral,Business Analytics,Aarav,Contacted,22000,6,Delhi NCR
+LEAD-0243,2026-11-07,Justdial,Data Analytics,Meera,Admitted,30000,3,Delhi NCR
+LEAD-0244,2026-11-09,Meta Ads,Data Analytics,Kabir,Not Interested,25000,2,Haryana
+LEAD-0245,2026-12-02,Referral,Python Programming,Kabir,Not Interested,22000,2,Uttar Pradesh
+LEAD-0246,2026-10-20,Google Ads,Python Programming,Diya,Follow-up,40000,7,Delhi NCR
+LEAD-0247,2026-11-28,Google Ads,Digital Marketing,Kabir,New,25000,1,Uttar Pradesh
+LEAD-0248,2026-12-18,Website,Python Programming,Rohan,Not Interested,40000,4,Haryana
+LEAD-0249,2026-11-11,Referral,Data Analytics,Rohan,Contacted,35000,2,Haryana
+LEAD-0250,2026-09-07,Google Ads,Data Analytics,Kabir,New,30000,6,Uttar Pradesh
+LEAD-0251,2026-09-03,Walk-in,Web Development,Kabir,Contacted,40000,2,Delhi NCR
+LEAD-0252,2026-10-15,Justdial,Web Development,Meera,Follow-up,22000,1,Haryana
+LEAD-0253,2026-11-03,Website,Web Development,Aarav,Follow-up,40000,4,Haryana
+LEAD-0254,2026-09-27,Google Ads,Business Analytics,Aarav,Follow-up,18000,4,Other
+LEAD-0255,2026-12-28,Justdial,Web Development,Diya,Follow-up,40000,7,Delhi NCR
+LEAD-0256,2026-09-19,Referral,Web Development,Diya,Contacted,18000,7,Other
+LEAD-0257,2026-12-17,Website,Python Programming,Rohan,Follow-up,35000,6,Haryana
+LEAD-0258,2026-09-14,Justdial,Python Programming,Diya,Admitted,30000,5,Haryana
+LEAD-0259,2026-10-01,Walk-in,Data Analytics,Aarav,Admitted,35000,3,Other
+LEAD-0260,2026-11-03,Walk-in,Business Analytics,Diya,Admitted,40000,3,Other
+LEAD-0261,2026-10-14,Google Ads,Business Analytics,Aarav,Follow-up,22000,5,Delhi NCR
+LEAD-0262,2026-12-08,Meta Ads,Business Analytics,Rohan,Admitted,35000,1,Haryana
+LEAD-0263,2026-11-25,Google Ads,Web Development,Aarav,Not Interested,18000,7,Haryana
+LEAD-0264,2026-12-05,Website,Python Programming,Diya,Contacted,25000,6,Haryana
+LEAD-0265,2026-09-19,Website,Digital Marketing,Meera,Counselling Completed,18000,4,Delhi NCR
+LEAD-0266,2026-10-27,Referral,Web Development,Kabir,Counselling Scheduled,30000,4,Delhi NCR
+LEAD-0267,2026-12-13,Justdial,Digital Marketing,Aarav,Counselling Completed,35000,7,Other
+LEAD-0268,2026-09-05,Meta Ads,Python Programming,Kabir,Counselling Scheduled,30000,1,Delhi NCR
+LEAD-0269,2026-09-01,Justdial,Python Programming,Rohan,Contacted,40000,4,Uttar Pradesh
+LEAD-0270,2026-10-16,Website,Data Analytics,Aarav,Admitted,25000,6,Haryana
+LEAD-0271,2026-11-08,Justdial,Python Programming,Meera,Follow-up,35000,6,Other
+LEAD-0272,2026-11-28,Referral,Business Analytics,Rohan,New,30000,6,Haryana
+LEAD-0273,2026-12-02,Meta Ads,Data Analytics,Rohan,Admitted,35000,4,Haryana
+LEAD-0274,2026-10-09,Justdial,Business Analytics,Meera,Not Interested,25000,3,Haryana
+LEAD-0275,2026-12-03,Referral,Web Development,Rohan,Admitted,40000,7,Other
+LEAD-0276,2026-10-30,Referral,Data Analytics,Kabir,New,18000,1,Haryana
+LEAD-0277,2026-11-14,Website,Data Analytics,Aarav,Counselling Scheduled,40000,6,Haryana
+LEAD-0278,2026-10-26,Google Ads,Business Analytics,Diya,Follow-up,25000,5,Other
+LEAD-0279,2026-12-13,Justdial,Data Analytics,Meera,Contacted,25000,4,Uttar Pradesh
+LEAD-0280,2026-11-10,Justdial,Python Programming,Diya,Counselling Scheduled,40000,2,Delhi NCR
+LEAD-0281,2026-10-03,Website,Web Development,Kabir,Follow-up,40000,4,Uttar Pradesh
+LEAD-0282,2026-10-20,Google Ads,Web Development,Kabir,Counselling Scheduled,40000,4,Other
+LEAD-0283,2026-10-05,Website,Web Development,Diya,Counselling Scheduled,30000,4,Delhi NCR
+LEAD-0284,2026-11-03,Justdial,Digital Marketing,Rohan,Follow-up,18000,6,Uttar Pradesh
+LEAD-0285,2026-10-07,Website,Web Development,Meera,New,35000,4,Haryana
+LEAD-0286,2026-09-09,Justdial,Business Analytics,Rohan,Admitted,25000,7,Uttar Pradesh
+LEAD-0287,2026-10-21,Website,Digital Marketing,Rohan,Contacted,30000,1,Uttar Pradesh
+LEAD-0288,2026-10-26,Justdial,Python Programming,Aarav,Counselling Completed,40000,2,Other
+LEAD-0289,2026-11-30,Meta Ads,Data Analytics,Kabir,Counselling Completed,25000,3,Haryana
+LEAD-0290,2026-11-03,Meta Ads,Data Analytics,Meera,New,30000,6,Delhi NCR
+LEAD-0291,2026-09-04,Justdial,Business Analytics,Meera,Contacted,40000,5,Haryana
+LEAD-0292,2026-10-06,Website,Data Analytics,Meera,New,25000,1,Haryana
+LEAD-0293,2026-09-29,Website,Data Analytics,Kabir,Counselling Completed,18000,6,Uttar Pradesh
+LEAD-0294,2026-12-25,Referral,Web Development,Aarav,Admitted,35000,2,Other
+LEAD-0295,2026-09-07,Walk-in,Web Development,Meera,Follow-up,40000,5,Haryana
+LEAD-0296,2026-12-15,Website,Web Development,Rohan,Not Interested,18000,5,Other
+LEAD-0297,2026-11-15,Meta Ads,Web Development,Meera,Counselling Scheduled,40000,7,Uttar Pradesh
+LEAD-0298,2026-10-19,Walk-in,Web Development,Kabir,Admitted,25000,4,Delhi NCR
+LEAD-0299,2026-12-19,Website,Business Analytics,Diya,Contacted,40000,5,Uttar Pradesh
+LEAD-0300,2026-10-16,Walk-in,Web Development,Diya,Admitted,25000,2,Haryana
+LEAD-0301,2026-10-06,Meta Ads,Python Programming,Aarav,Counselling Scheduled,22000,3,Haryana
+LEAD-0302,2026-09-06,Referral,Web Development,Meera,Contacted,18000,3,Haryana
+LEAD-0303,2026-09-23,Justdial,Business Analytics,Diya,New,35000,4,Uttar Pradesh
+LEAD-0304,2026-09-27,Website,Data Analytics,Meera,New,40000,3,Delhi NCR
+LEAD-0305,2026-12-06,Website,Digital Marketing,Diya,New,35000,4,Uttar Pradesh
+LEAD-0306,2026-12-01,Website,Python Programming,Rohan,Not Interested,30000,1,Uttar Pradesh
+LEAD-0307,2026-12-14,Website,Web Development,Rohan,Follow-up,35000,7,Uttar Pradesh
+LEAD-0308,2026-09-27,Justdial,Business Analytics,Kabir,Contacted,22000,2,Haryana
+LEAD-0309,2026-10-04,Walk-in,Web Development,Diya,Contacted,30000,3,Uttar Pradesh
+LEAD-0310,2026-09-04,Walk-in,Python Programming,Diya,Counselling Scheduled,30000,7,Other
+LEAD-0311,2026-11-22,Walk-in,Python Programming,Diya,Counselling Completed,30000,4,Delhi NCR
+LEAD-0312,2026-09-24,Walk-in,Digital Marketing,Rohan,Counselling Scheduled,35000,6,Delhi NCR
+LEAD-0313,2026-11-21,Meta Ads,Digital Marketing,Diya,Counselling Scheduled,18000,1,Delhi NCR
+LEAD-0314,2026-11-03,Google Ads,Python Programming,Aarav,Admitted,22000,2,Other
+LEAD-0315,2026-11-14,Meta Ads,Digital Marketing,Diya,Admitted,35000,6,Delhi NCR
+LEAD-0316,2026-10-04,Meta Ads,Digital Marketing,Diya,Not Interested,18000,7,Uttar Pradesh
+LEAD-0317,2026-10-26,Justdial,Business Analytics,Kabir,Counselling Scheduled,18000,7,Uttar Pradesh
+LEAD-0318,2026-09-01,Website,Python Programming,Diya,Counselling Scheduled,30000,2,Uttar Pradesh
+LEAD-0319,2026-09-09,Walk-in,Web Development,Meera,Counselling Scheduled,40000,4,Uttar Pradesh
+LEAD-0320,2026-09-22,Referral,Data Analytics,Meera,Not Interested,18000,1,Uttar Pradesh
+LEAD-0321,2026-11-06,Referral,Web Development,Meera,Admitted,35000,5,Other
+LEAD-0322,2026-10-29,Justdial,Web Development,Meera,Admitted,18000,2,Haryana
+LEAD-0323,2026-10-16,Website,Python Programming,Meera,Follow-up,30000,1,Haryana
+LEAD-0324,2026-09-12,Justdial,Python Programming,Aarav,New,25000,7,Delhi NCR
+LEAD-0325,2026-10-28,Referral,Business Analytics,Aarav,Counselling Completed,35000,1,Uttar Pradesh
+LEAD-0326,2026-11-19,Google Ads,Web Development,Aarav,Follow-up,35000,6,Other
+LEAD-0327,2026-09-14,Walk-in,Data Analytics,Kabir,Admitted,40000,4,Uttar Pradesh
+LEAD-0328,2026-11-25,Referral,Web Development,Meera,New,30000,1,Other
+LEAD-0329,2026-09-14,Google Ads,Web Development,Meera,Follow-up,40000,4,Other
+LEAD-0330,2026-11-26,Walk-in,Data Analytics,Aarav,Contacted,40000,6,Delhi NCR
+LEAD-0331,2026-10-29,Meta Ads,Digital Marketing,Aarav,Counselling Scheduled,40000,2,Delhi NCR
+LEAD-0332,2026-12-21,Walk-in,Business Analytics,Diya,Admitted,25000,2,Delhi NCR
+LEAD-0333,2026-12-14,Referral,Digital Marketing,Rohan,Contacted,40000,4,Other
+LEAD-0334,2026-09-11,Meta Ads,Data Analytics,Rohan,New,22000,5,Other
+LEAD-0335,2026-10-08,Walk-in,Data Analytics,Aarav,Admitted,25000,7,Uttar Pradesh
+LEAD-0336,2026-10-16,Justdial,Digital Marketing,Aarav,Follow-up,35000,7,Uttar Pradesh
+LEAD-0337,2026-11-12,Meta Ads,Python Programming,Aarav,Contacted,22000,2,Uttar Pradesh
+LEAD-0338,2026-12-23,Justdial,Web Development,Meera,New,18000,5,Delhi NCR
+LEAD-0339,2026-12-12,Meta Ads,Python Programming,Meera,Follow-up,22000,3,Haryana
+LEAD-0340,2026-09-20,Google Ads,Business Analytics,Diya,New,30000,6,Delhi NCR
+LEAD-0341,2026-10-08,Justdial,Web Development,Rohan,Admitted,30000,1,Uttar Pradesh
+LEAD-0342,2026-12-04,Meta Ads,Digital Marketing,Rohan,New,40000,1,Haryana
+LEAD-0343,2026-12-19,Meta Ads,Python Programming,Meera,Counselling Scheduled,25000,4,Delhi NCR
+LEAD-0344,2026-12-14,Justdial,Digital Marketing,Rohan,Admitted,25000,2,Haryana
+LEAD-0345,2026-12-01,Meta Ads,Web Development,Diya,Counselling Scheduled,25000,1,Delhi NCR
+LEAD-0346,2026-11-02,Walk-in,Web Development,Meera,Contacted,22000,6,Uttar Pradesh
+LEAD-0347,2026-10-26,Justdial,Web Development,Aarav,Follow-up,30000,7,Haryana
+LEAD-0348,2026-12-02,Website,Business Analytics,Meera,Admitted,22000,6,Haryana
+LEAD-0349,2026-09-19,Website,Business Analytics,Rohan,Counselling Scheduled,35000,7,Delhi NCR
+LEAD-0350,2026-10-24,Meta Ads,Data Analytics,Aarav,Admitted,35000,4,Other
+LEAD-0351,2026-09-20,Walk-in,Digital Marketing,Rohan,Counselling Completed,30000,2,Haryana
+LEAD-0352,2026-12-29,Referral,Data Analytics,Meera,New,30000,7,Haryana
+LEAD-0353,2026-11-10,Website,Python Programming,Aarav,Follow-up,35000,5,Uttar Pradesh
+LEAD-0354,2026-09-25,Meta Ads,Digital Marketing,Diya,Contacted,35000,3,Delhi NCR
+LEAD-0355,2026-10-29,Walk-in,Python Programming,Kabir,Counselling Scheduled,30000,6,Delhi NCR
+LEAD-0356,2026-09-18,Google Ads,Web Development,Rohan,Counselling Completed,25000,4,Uttar Pradesh
+LEAD-0357,2026-10-07,Justdial,Python Programming,Kabir,New,35000,1,Haryana
+LEAD-0358,2026-11-15,Website,Python Programming,Meera,Contacted,40000,7,Other
+LEAD-0359,2026-09-24,Referral,Data Analytics,Rohan,Contacted,18000,2,Other
+LEAD-0360,2026-11-25,Meta Ads,Digital Marketing,Aarav,Counselling Completed,30000,2,Other
+LEAD-0361,2026-12-27,Walk-in,Business Analytics,Meera,New,40000,6,Other
+LEAD-0362,2026-09-18,Website,Data Analytics,Diya,Counselling Completed,40000,7,Haryana
+LEAD-0363,2026-12-19,Google Ads,Digital Marketing,Rohan,Admitted,30000,7,Other
+LEAD-0364,2026-12-21,Justdial,Digital Marketing,Diya,Contacted,35000,2,Other
+LEAD-0365,2026-11-15,Walk-in,Digital Marketing,Kabir,Contacted,35000,1,Uttar Pradesh
+LEAD-0366,2026-10-29,Referral,Web Development,Rohan,Follow-up,30000,7,Haryana
+LEAD-0367,2026-09-28,Justdial,Web Development,Diya,Contacted,40000,4,Other
+LEAD-0368,2026-09-16,Website,Digital Marketing,Meera,New,22000,3,Delhi NCR
+LEAD-0369,2026-12-29,Meta Ads,Business Analytics,Kabir,Contacted,22000,6,Delhi NCR
+LEAD-0370,2026-10-14,Walk-in,Digital Marketing,Aarav,Contacted,40000,6,Haryana
+LEAD-0371,2026-09-15,Referral,Web Development,Aarav,Counselling Completed,30000,7,Uttar Pradesh
+LEAD-0372,2026-12-24,Referral,Data Analytics,Meera,Not Interested,18000,1,Haryana
+LEAD-0373,2026-12-11,Referral,Business Analytics,Diya,New,35000,6,Delhi NCR
+LEAD-0374,2026-11-25,Justdial,Data Analytics,Rohan,Contacted,30000,5,Uttar Pradesh
+LEAD-0375,2026-12-09,Walk-in,Data Analytics,Kabir,Contacted,22000,4,Delhi NCR
+LEAD-0376,2026-09-20,Referral,Web Development,Meera,Admitted,40000,7,Delhi NCR
+LEAD-0377,2026-11-28,Meta Ads,Data Analytics,Meera,Contacted,40000,1,Delhi NCR
+LEAD-0378,2026-11-22,Walk-in,Data Analytics,Rohan,Counselling Scheduled,22000,3,Delhi NCR
+LEAD-0379,2026-11-24,Google Ads,Web Development,Aarav,Counselling Completed,25000,7,Uttar Pradesh
+LEAD-0380,2026-10-25,Walk-in,Python Programming,Aarav,Admitted,35000,4,Uttar Pradesh
+LEAD-0381,2026-09-08,Website,Digital Marketing,Diya,Contacted,35000,3,Other
+LEAD-0382,2026-12-11,Google Ads,Business Analytics,Aarav,Not Interested,40000,3,Haryana
+LEAD-0383,2026-12-14,Referral,Web Development,Kabir,New,30000,7,Uttar Pradesh
+LEAD-0384,2026-11-26,Meta Ads,Data Analytics,Aarav,Contacted,30000,6,Haryana
+LEAD-0385,2026-09-28,Walk-in,Business Analytics,Rohan,Admitted,30000,1,Other
+LEAD-0386,2026-10-08,Website,Web Development,Kabir,Counselling Scheduled,22000,3,Haryana
+LEAD-0387,2026-10-09,Google Ads,Python Programming,Kabir,New,25000,3,Delhi NCR
+LEAD-0388,2026-10-10,Meta Ads,Web Development,Aarav,Counselling Completed,25000,1,Delhi NCR
+LEAD-0389,2026-10-15,Referral,Web Development,Aarav,Counselling Scheduled,35000,4,Other
+LEAD-0390,2026-11-23,Google Ads,Business Analytics,Rohan,New,25000,7,Haryana
+LEAD-0391,2026-12-14,Google Ads,Web Development,Rohan,New,22000,3,Haryana
+LEAD-0392,2026-12-21,Justdial,Python Programming,Kabir,Contacted,18000,5,Uttar Pradesh
+LEAD-0393,2026-10-31,Meta Ads,Digital Marketing,Kabir,Admitted,25000,2,Haryana
+LEAD-0394,2026-10-23,Referral,Data Analytics,Meera,Follow-up,30000,2,Other
+LEAD-0395,2026-09-29,Referral,Web Development,Kabir,New,22000,3,Uttar Pradesh
+LEAD-0396,2026-11-18,Google Ads,Python Programming,Meera,New,30000,5,Haryana
+LEAD-0397,2026-10-23,Google Ads,Data Analytics,Aarav,Not Interested,18000,1,Delhi NCR
+LEAD-0398,2026-10-25,Referral,Python Programming,Diya,Not Interested,40000,1,Delhi NCR
+LEAD-0399,2026-10-16,Justdial,Digital Marketing,Rohan,Admitted,30000,6,Other
+LEAD-0400,2026-12-23,Google Ads,Business Analytics,Meera,Counselling Completed,35000,6,Uttar Pradesh
+LEAD-0401,2026-12-24,Justdial,Data Analytics,Diya,Not Interested,22000,5,Uttar Pradesh
+LEAD-0402,2026-10-29,Google Ads,Python Programming,Kabir,Contacted,35000,1,Haryana
+LEAD-0403,2026-10-28,Website,Web Development,Kabir,Admitted,25000,4,Haryana
+LEAD-0404,2026-11-16,Walk-in,Python Programming,Aarav,Not Interested,40000,2,Haryana
+LEAD-0405,2026-09-08,Meta Ads,Web Development,Rohan,Counselling Scheduled,35000,2,Haryana
+LEAD-0406,2026-09-04,Google Ads,Digital Marketing,Kabir,Counselling Completed,40000,5,Haryana
+LEAD-0407,2026-12-17,Website,Business Analytics,Kabir,New,18000,2,Haryana
+LEAD-0408,2026-11-15,Meta Ads,Web Development,Rohan,Not Interested,40000,1,Other
+LEAD-0409,2026-11-20,Referral,Web Development,Kabir,Counselling Scheduled,22000,7,Uttar Pradesh
+LEAD-0410,2026-12-07,Justdial,Business Analytics,Rohan,Contacted,18000,5,Other
+LEAD-0411,2026-11-24,Referral,Data Analytics,Rohan,Contacted,35000,2,Delhi NCR
+LEAD-0412,2026-09-16,Referral,Data Analytics,Aarav,Follow-up,18000,3,Delhi NCR
+LEAD-0413,2026-11-12,Walk-in,Python Programming,Kabir,Contacted,35000,7,Haryana
+LEAD-0414,2026-12-07,Justdial,Data Analytics,Aarav,Counselling Completed,30000,4,Haryana
+LEAD-0415,2026-11-04,Meta Ads,Python Programming,Diya,Counselling Scheduled,25000,6,Other
+LEAD-0416,2026-09-23,Meta Ads,Business Analytics,Kabir,Contacted,40000,3,Uttar Pradesh
+LEAD-0417,2026-12-23,Meta Ads,Web Development,Kabir,Counselling Scheduled,22000,1,Haryana
+LEAD-0418,2026-11-24,Walk-in,Data Analytics,Kabir,Admitted,35000,5,Haryana
+LEAD-0419,2026-09-18,Referral,Digital Marketing,Kabir,Not Interested,18000,1,Uttar Pradesh
+LEAD-0420,2026-09-07,Justdial,Python Programming,Meera,Counselling Scheduled,35000,2,Other
+LEAD-0421,2026-10-14,Website,Python Programming,Diya,Not Interested,18000,6,Uttar Pradesh
+LEAD-0422,2026-09-07,Google Ads,Web Development,Rohan,New,18000,4,Delhi NCR
+LEAD-0423,2026-11-11,Justdial,Business Analytics,Diya,Contacted,25000,4,Haryana
+LEAD-0424,2026-10-20,Referral,Python Programming,Diya,Admitted,22000,1,Uttar Pradesh
+LEAD-0425,2026-11-12,Walk-in,Digital Marketing,Meera,Follow-up,18000,1,Delhi NCR
+LEAD-0426,2026-10-31,Referral,Digital Marketing,Aarav,Counselling Scheduled,22000,1,Uttar Pradesh
+LEAD-0427,2026-10-06,Meta Ads,Business Analytics,Aarav,Counselling Completed,35000,7,Haryana
+LEAD-0428,2026-12-20,Google Ads,Business Analytics,Aarav,Contacted,35000,7,Other
+LEAD-0429,2026-11-18,Website,Digital Marketing,Aarav,Follow-up,22000,5,Other
+LEAD-0430,2026-12-16,Referral,Digital Marketing,Meera,Counselling Completed,35000,3,Uttar Pradesh
+LEAD-0431,2026-12-08,Justdial,Business Analytics,Rohan,New,25000,7,Uttar Pradesh
+LEAD-0432,2026-10-03,Referral,Data Analytics,Diya,Contacted,40000,2,Other
+LEAD-0433,2026-09-24,Website,Python Programming,Rohan,Counselling Scheduled,18000,7,Other
+LEAD-0434,2026-11-23,Walk-in,Business Analytics,Kabir,Follow-up,35000,3,Delhi NCR
+LEAD-0435,2026-11-19,Website,Web Development,Aarav,Follow-up,30000,7,Delhi NCR
+LEAD-0436,2026-10-04,Referral,Data Analytics,Diya,Counselling Scheduled,25000,4,Other
+LEAD-0437,2026-12-10,Meta Ads,Business Analytics,Diya,Admitted,30000,7,Delhi NCR
+LEAD-0438,2026-10-06,Website,Web Development,Aarav,Contacted,35000,2,Uttar Pradesh
+LEAD-0439,2026-09-17,Google Ads,Data Analytics,Meera,Not Interested,22000,1,Other
+LEAD-0440,2026-09-06,Website,Data Analytics,Meera,Admitted,22000,2,Delhi NCR
+LEAD-0441,2026-10-14,Website,Business Analytics,Meera,Counselling Scheduled,40000,7,Other
+LEAD-0442,2026-12-12,Referral,Python Programming,Rohan,Counselling Completed,22000,2,Uttar Pradesh
+LEAD-0443,2026-11-18,Website,Business Analytics,Meera,Admitted,25000,5,Other
+LEAD-0444,2026-12-01,Walk-in,Web Development,Meera,Contacted,25000,2,Uttar Pradesh
+LEAD-0445,2026-12-29,Justdial,Python Programming,Meera,Contacted,30000,4,Uttar Pradesh
+LEAD-0446,2026-12-17,Walk-in,Digital Marketing,Rohan,Counselling Completed,40000,5,Uttar Pradesh
+LEAD-0447,2026-09-30,Meta Ads,Digital Marketing,Aarav,Counselling Scheduled,25000,3,Delhi NCR
+LEAD-0448,2026-12-18,Justdial,Web Development,Kabir,Counselling Scheduled,40000,4,Uttar Pradesh
+LEAD-0449,2026-10-21,Walk-in,Digital Marketing,Kabir,Admitted,40000,3,Other
+LEAD-0450,2026-11-22,Justdial,Digital Marketing,Kabir,Follow-up,40000,3,Haryana
+LEAD-0451,2026-11-05,Meta Ads,Business Analytics,Aarav,Contacted,30000,6,Delhi NCR
+LEAD-0452,2026-10-18,Google Ads,Digital Marketing,Aarav,Contacted,18000,6,Uttar Pradesh
+LEAD-0453,2026-12-10,Justdial,Business Analytics,Kabir,Contacted,22000,2,Other
+LEAD-0454,2026-10-01,Referral,Data Analytics,Meera,Admitted,25000,7,Uttar Pradesh
+LEAD-0455,2026-12-17,Walk-in,Python Programming,Kabir,Contacted,30000,4,Uttar Pradesh
+LEAD-0456,2026-11-24,Referral,Business Analytics,Diya,Contacted,22000,6,Delhi NCR
+LEAD-0457,2026-10-16,Website,Digital Marketing,Rohan,Contacted,18000,2,Uttar Pradesh
+LEAD-0458,2026-12-29,Google Ads,Digital Marketing,Rohan,Contacted,18000,3,Haryana
+LEAD-0459,2026-10-26,Justdial,Business Analytics,Rohan,Admitted,35000,3,Uttar Pradesh
+LEAD-0460,2026-11-26,Justdial,Digital Marketing,Kabir,Admitted,25000,3,Uttar Pradesh
+LEAD-0461,2026-10-09,Meta Ads,Python Programming,Meera,Admitted,18000,7,Uttar Pradesh
+LEAD-0462,2026-09-13,Meta Ads,Business Analytics,Aarav,Counselling Completed,35000,6,Uttar Pradesh
+LEAD-0463,2026-10-20,Walk-in,Business Analytics,Diya,Admitted,30000,7,Uttar Pradesh
+LEAD-0464,2026-11-05,Referral,Python Programming,Rohan,Contacted,18000,6,Haryana
+LEAD-0465,2026-09-01,Meta Ads,Python Programming,Diya,Counselling Completed,40000,1,Delhi NCR
+LEAD-0466,2026-10-08,Website,Data Analytics,Kabir,Not Interested,35000,5,Other
+LEAD-0467,2026-11-28,Website,Data Analytics,Rohan,Admitted,18000,4,Haryana
+LEAD-0468,2026-12-04,Referral,Digital Marketing,Rohan,Counselling Scheduled,35000,2,Delhi NCR
+LEAD-0469,2026-09-12,Website,Data Analytics,Kabir,New,25000,7,Delhi NCR
+LEAD-0470,2026-12-11,Justdial,Business Analytics,Diya,Admitted,22000,7,Uttar Pradesh
+LEAD-0471,2026-12-09,Website,Business Analytics,Rohan,Follow-up,35000,2,Other
+LEAD-0472,2026-12-13,Google Ads,Digital Marketing,Diya,Counselling Completed,22000,7,Delhi NCR
+LEAD-0473,2026-10-18,Referral,Data Analytics,Meera,Counselling Scheduled,30000,5,Uttar Pradesh
+LEAD-0474,2026-10-11,Google Ads,Business Analytics,Meera,Contacted,35000,3,Uttar Pradesh
+LEAD-0475,2026-11-29,Meta Ads,Digital Marketing,Aarav,Contacted,18000,2,Delhi NCR
+LEAD-0476,2026-12-05,Justdial,Web Development,Rohan,Counselling Scheduled,25000,4,Delhi NCR
+LEAD-0477,2026-11-12,Meta Ads,Python Programming,Rohan,Follow-up,40000,1,Other
+LEAD-0478,2026-09-07,Meta Ads,Data Analytics,Aarav,Admitted,25000,3,Delhi NCR
+LEAD-0479,2026-12-06,Walk-in,Digital Marketing,Meera,Contacted,25000,6,Haryana
+LEAD-0480,2026-12-06,Google Ads,Web Development,Rohan,Admitted,25000,5,Delhi NCR
+LEAD-0481,2026-11-21,Walk-in,Python Programming,Rohan,New,35000,3,Uttar Pradesh
+LEAD-0482,2026-10-29,Referral,Business Analytics,Aarav,Counselling Scheduled,18000,2,Other
+LEAD-0483,2026-11-16,Referral,Data Analytics,Aarav,Admitted,25000,1,Delhi NCR
+LEAD-0484,2026-09-11,Website,Business Analytics,Aarav,Contacted,25000,6,Uttar Pradesh
+LEAD-0485,2026-10-08,Meta Ads,Data Analytics,Rohan,Admitted,18000,4,Delhi NCR
+LEAD-0486,2026-11-13,Justdial,Data Analytics,Rohan,Not Interested,40000,3,Delhi NCR
+LEAD-0487,2026-09-04,Website,Data Analytics,Kabir,Not Interested,35000,4,Delhi NCR
+LEAD-0488,2026-10-21,Justdial,Data Analytics,Kabir,Counselling Completed,40000,5,Other
+LEAD-0489,2026-11-30,Justdial,Digital Marketing,Kabir,Contacted,22000,2,Uttar Pradesh
+LEAD-0490,2026-09-16,Meta Ads,Business Analytics,Aarav,Counselling Completed,30000,7,Haryana
+LEAD-0491,2026-12-05,Meta Ads,Data Analytics,Kabir,Counselling Completed,25000,7,Haryana
+LEAD-0492,2026-09-23,Justdial,Python Programming,Meera,New,35000,3,Other
+LEAD-0493,2026-10-28,Walk-in,Web Development,Diya,Contacted,25000,3,Other
+LEAD-0494,2026-09-16,Website,Web Development,Diya,Contacted,22000,5,Haryana
+LEAD-0495,2026-10-29,Meta Ads,Business Analytics,Diya,Contacted,25000,4,Delhi NCR
+LEAD-0496,2026-12-17,Meta Ads,Business Analytics,Aarav,New,35000,7,Haryana
+LEAD-0497,2026-10-20,Website,Digital Marketing,Diya,Not Interested,30000,7,Other
+LEAD-0498,2026-12-06,Justdial,Digital Marketing,Aarav,Counselling Scheduled,25000,4,Haryana
+LEAD-0499,2026-11-26,Referral,Data Analytics,Kabir,Admitted,35000,4,Uttar Pradesh
+LEAD-0500,2026-09-15,Justdial,Business Analytics,Diya,Counselling Completed,30000,5,Haryana
+LEAD-0501,2026-09-22,Google Ads,Digital Marketing,Diya,Follow-up,40000,2,Delhi NCR
+LEAD-0502,2026-10-31,Referral,Python Programming,Kabir,Contacted,25000,7,Delhi NCR
+LEAD-0503,2026-12-18,Meta Ads,Web Development,Meera,New,25000,1,Haryana
+LEAD-0504,2026-09-08,Walk-in,Data Analytics,Rohan,Admitted,40000,5,Uttar Pradesh
+LEAD-0505,2026-12-23,Justdial,Web Development,Kabir,Counselling Scheduled,25000,5,Haryana
+LEAD-0506,2026-10-07,Meta Ads,Python Programming,Diya,Follow-up,40000,6,Delhi NCR
+LEAD-0507,2026-09-06,Walk-in,Digital Marketing,Aarav,Follow-up,35000,7,Delhi NCR
+LEAD-0508,2026-12-14,Justdial,Business Analytics,Aarav,Follow-up,25000,4,Delhi NCR
+LEAD-0509,2026-09-04,Website,Business Analytics,Kabir,New,25000,5,Delhi NCR
+LEAD-0510,2026-09-23,Walk-in,Digital Marketing,Kabir,Admitted,40000,2,Haryana
+LEAD-0511,2026-12-14,Justdial,Python Programming,Aarav,Counselling Completed,18000,7,Haryana
+LEAD-0512,2026-11-02,Walk-in,Python Programming,Diya,Not Interested,22000,2,Delhi NCR
+LEAD-0513,2026-10-12,Justdial,Digital Marketing,Meera,Contacted,22000,4,Other
+LEAD-0514,2026-11-05,Justdial,Digital Marketing,Meera,Contacted,35000,7,Uttar Pradesh
+LEAD-0515,2026-10-01,Meta Ads,Data Analytics,Aarav,Not Interested,22000,3,Uttar Pradesh
+LEAD-0516,2026-09-18,Google Ads,Business Analytics,Rohan,Follow-up,25000,1,Delhi NCR
+LEAD-0517,2026-09-03,Walk-in,Digital Marketing,Meera,Admitted,35000,3,Delhi NCR
+LEAD-0518,2026-12-19,Justdial,Python Programming,Aarav,Admitted,18000,7,Uttar Pradesh
+LEAD-0519,2026-09-04,Google Ads,Web Development,Kabir,Admitted,40000,1,Haryana
+LEAD-0520,2026-12-04,Website,Python Programming,Meera,Admitted,22000,3,Other
+LEAD-0521,2026-10-13,Meta Ads,Web Development,Meera,Contacted,22000,4,Other
+LEAD-0522,2026-09-26,Meta Ads,Web Development,Aarav,Contacted,40000,3,Other
+LEAD-0523,2026-12-08,Google Ads,Digital Marketing,Aarav,Counselling Completed,22000,1,Other
+LEAD-0524,2026-12-07,Google Ads,Python Programming,Meera,Not Interested,40000,2,Delhi NCR
+LEAD-0525,2026-11-09,Referral,Business Analytics,Rohan,Counselling Completed,22000,6,Other
+LEAD-0526,2026-09-24,Referral,Digital Marketing,Rohan,Contacted,22000,2,Haryana
+LEAD-0527,2026-12-17,Meta Ads,Data Analytics,Aarav,Follow-up,35000,3,Delhi NCR
+LEAD-0528,2026-09-03,Justdial,Web Development,Rohan,Admitted,18000,6,Other
+LEAD-0529,2026-10-26,Referral,Digital Marketing,Rohan,Counselling Completed,18000,4,Haryana
+LEAD-0530,2026-12-24,Referral,Data Analytics,Rohan,Not Interested,30000,7,Other
+LEAD-0531,2026-10-07,Google Ads,Data Analytics,Diya,Admitted,35000,6,Delhi NCR
+LEAD-0532,2026-09-18,Referral,Python Programming,Kabir,Counselling Completed,40000,4,Uttar Pradesh
+LEAD-0533,2026-11-16,Google Ads,Business Analytics,Meera,Counselling Scheduled,22000,5,Delhi NCR
+LEAD-0534,2026-11-04,Google Ads,Web Development,Meera,New,25000,3,Delhi NCR
+LEAD-0535,2026-10-16,Justdial,Web Development,Aarav,Counselling Completed,18000,1,Other
+LEAD-0536,2026-10-30,Meta Ads,Digital Marketing,Kabir,New,35000,3,Uttar Pradesh
+LEAD-0537,2026-12-18,Justdial,Digital Marketing,Kabir,New,30000,3,Haryana
+LEAD-0538,2026-10-17,Google Ads,Python Programming,Diya,Follow-up,22000,5,Haryana
+LEAD-0539,2026-12-07,Walk-in,Digital Marketing,Diya,New,18000,5,Haryana
+LEAD-0540,2026-10-16,Walk-in,Python Programming,Diya,Follow-up,30000,5,Haryana
+LEAD-0541,2026-10-28,Justdial,Digital Marketing,Diya,Counselling Scheduled,40000,1,Delhi NCR
+LEAD-0542,2026-11-15,Walk-in,Business Analytics,Meera,New,30000,7,Uttar Pradesh
+LEAD-0543,2026-11-15,Google Ads,Data Analytics,Meera,Counselling Completed,40000,6,Uttar Pradesh
+LEAD-0544,2026-10-24,Referral,Business Analytics,Meera,New,22000,1,Delhi NCR
+LEAD-0545,2026-10-29,Justdial,Data Analytics,Diya,Follow-up,30000,1,Uttar Pradesh
+LEAD-0546,2026-12-07,Google Ads,Data Analytics,Rohan,Counselling Scheduled,18000,1,Haryana
+LEAD-0547,2026-09-27,Walk-in,Digital Marketing,Aarav,Follow-up,30000,7,Haryana
+LEAD-0548,2026-09-13,Walk-in,Business Analytics,Kabir,Admitted,30000,5,Delhi NCR
+LEAD-0549,2026-11-30,Walk-in,Digital Marketing,Diya,Not Interested,18000,5,Delhi NCR
+LEAD-0550,2026-11-21,Google Ads,Python Programming,Diya,Counselling Scheduled,25000,4,Haryana
+LEAD-0551,2026-11-19,Referral,Web Development,Rohan,New,18000,5,Other
+LEAD-0552,2026-12-14,Justdial,Web Development,Meera,Follow-up,30000,7,Delhi NCR
+LEAD-0553,2026-11-23,Google Ads,Data Analytics,Rohan,Contacted,22000,6,Haryana
+LEAD-0554,2026-11-10,Walk-in,Digital Marketing,Kabir,Contacted,22000,3,Delhi NCR
+LEAD-0555,2026-12-13,Referral,Data Analytics,Meera,Contacted,18000,1,Uttar Pradesh
+LEAD-0556,2026-11-06,Walk-in,Python Programming,Aarav,Follow-up,40000,7,Uttar Pradesh
+LEAD-0557,2026-10-11,Meta Ads,Digital Marketing,Kabir,Counselling Scheduled,18000,6,Other
+LEAD-0558,2026-11-16,Justdial,Digital Marketing,Rohan,New,22000,7,Delhi NCR
+LEAD-0559,2026-12-01,Website,Web Development,Diya,New,18000,6,Other
+LEAD-0560,2026-09-19,Google Ads,Digital Marketing,Aarav,Counselling Scheduled,22000,3,Uttar Pradesh
+LEAD-0561,2026-11-26,Website,Python Programming,Rohan,New,30000,2,Delhi NCR
+LEAD-0562,2026-12-10,Justdial,Digital Marketing,Aarav,Follow-up,22000,3,Haryana
+LEAD-0563,2026-09-06,Walk-in,Data Analytics,Rohan,Counselling Scheduled,40000,7,Haryana
+LEAD-0564,2026-10-22,Website,Data Analytics,Diya,New,25000,6,Delhi NCR
+LEAD-0565,2026-11-17,Justdial,Python Programming,Rohan,Counselling Completed,35000,7,Other
+LEAD-0566,2026-10-23,Justdial,Web Development,Rohan,New,40000,2,Uttar Pradesh
+LEAD-0567,2026-12-28,Justdial,Python Programming,Kabir,Follow-up,35000,7,Delhi NCR
+LEAD-0568,2026-12-14,Walk-in,Web Development,Diya,Follow-up,22000,3,Other
+LEAD-0569,2026-11-14,Meta Ads,Python Programming,Aarav,Counselling Scheduled,35000,2,Haryana
+LEAD-0570,2026-10-31,Meta Ads,Business Analytics,Meera,Follow-up,40000,7,Other
+LEAD-0571,2026-09-28,Website,Digital Marketing,Kabir,Counselling Scheduled,18000,2,Delhi NCR
+LEAD-0572,2026-11-15,Referral,Python Programming,Aarav,Follow-up,35000,2,Uttar Pradesh
+LEAD-0573,2026-11-19,Justdial,Digital Marketing,Kabir,Contacted,30000,5,Uttar Pradesh
+LEAD-0574,2026-12-14,Google Ads,Business Analytics,Rohan,Follow-up,25000,1,Delhi NCR
+LEAD-0575,2026-12-02,Website,Python Programming,Diya,Admitted,40000,6,Delhi NCR
+LEAD-0576,2026-11-21,Referral,Python Programming,Aarav,Not Interested,30000,1,Uttar Pradesh
+LEAD-0577,2026-11-25,Referral,Web Development,Diya,Counselling Completed,25000,6,Haryana
+LEAD-0578,2026-11-13,Google Ads,Web Development,Kabir,Counselling Completed,25000,2,Haryana
+LEAD-0579,2026-12-10,Walk-in,Digital Marketing,Rohan,Counselling Completed,40000,1,Delhi NCR
+LEAD-0580,2026-11-05,Justdial,Web Development,Rohan,Counselling Completed,30000,5,Other
+LEAD-0581,2026-10-04,Walk-in,Digital Marketing,Aarav,Contacted,22000,5,Delhi NCR
+LEAD-0582,2026-10-17,Website,Business Analytics,Rohan,Follow-up,40000,7,Delhi NCR
+LEAD-0583,2026-11-04,Walk-in,Business Analytics,Diya,New,22000,6,Other
+LEAD-0584,2026-09-10,Google Ads,Web Development,Aarav,Not Interested,30000,6,Uttar Pradesh
+LEAD-0585,2026-10-31,Google Ads,Python Programming,Aarav,Admitted,22000,6,Haryana
+LEAD-0586,2026-12-17,Google Ads,Python Programming,Kabir,Admitted,18000,3,Haryana
+LEAD-0587,2026-10-16,Meta Ads,Digital Marketing,Meera,Contacted,40000,6,Haryana
+LEAD-0588,2026-12-25,Meta Ads,Data Analytics,Diya,Admitted,25000,6,Uttar Pradesh
+LEAD-0589,2026-10-25,Justdial,Web Development,Aarav,Admitted,25000,1,Uttar Pradesh
+LEAD-0590,2026-12-28,Google Ads,Data Analytics,Meera,New,22000,2,Other
+LEAD-0591,2026-09-29,Justdial,Web Development,Meera,Not Interested,18000,4,Delhi NCR
+LEAD-0592,2026-10-31,Referral,Web Development,Aarav,Follow-up,25000,4,Delhi NCR
+LEAD-0593,2026-10-10,Walk-in,Python Programming,Rohan,Admitted,22000,6,Other
+LEAD-0594,2026-12-14,Google Ads,Business Analytics,Diya,Counselling Scheduled,35000,6,Haryana
+LEAD-0595,2026-09-13,Meta Ads,Digital Marketing,Kabir,Not Interested,40000,7,Other
+LEAD-0596,2026-12-13,Walk-in,Business Analytics,Meera,Not Interested,25000,4,Haryana
+LEAD-0597,2026-11-20,Walk-in,Business Analytics,Diya,Counselling Scheduled,18000,5,Haryana
+LEAD-0598,2026-11-24,Google Ads,Python Programming,Meera,Admitted,18000,7,Uttar Pradesh
+LEAD-0599,2026-10-17,Website,Data Analytics,Kabir,Counselling Scheduled,22000,5,Haryana
+LEAD-0600,2026-10-29,Walk-in,Digital Marketing,Kabir,New,25000,7,Uttar Pradesh
+LEAD-0601,2026-09-25,Google Ads,Web Development,Diya,Admitted,40000,2,Delhi NCR
+LEAD-0602,2026-12-13,Walk-in,Python Programming,Meera,Not Interested,40000,7,Other
+LEAD-0603,2026-12-25,Justdial,Data Analytics,Kabir,Counselling Completed,35000,5,Other
+LEAD-0604,2026-10-18,Google Ads,Business Analytics,Aarav,Not Interested,40000,3,Other
+LEAD-0605,2026-10-13,Referral,Python Programming,Meera,Counselling Completed,25000,6,Uttar Pradesh
+LEAD-0606,2026-11-30,Referral,Web Development,Diya,Counselling Completed,40000,7,Delhi NCR
+LEAD-0607,2026-09-17,Justdial,Python Programming,Meera,Admitted,22000,3,Delhi NCR
+LEAD-0608,2026-10-21,Website,Python Programming,Diya,Contacted,18000,5,Other
+LEAD-0609,2026-09-21,Referral,Digital Marketing,Aarav,Counselling Completed,35000,2,Haryana
+LEAD-0610,2026-12-04,Website,Digital Marketing,Rohan,Counselling Completed,25000,5,Uttar Pradesh
+LEAD-0611,2026-11-11,Walk-in,Business Analytics,Diya,Follow-up,25000,4,Other
+LEAD-0612,2026-09-28,Walk-in,Business Analytics,Aarav,Not Interested,30000,7,Haryana
+LEAD-0613,2026-11-12,Walk-in,Data Analytics,Aarav,Contacted,30000,2,Haryana
+LEAD-0614,2026-10-21,Referral,Digital Marketing,Rohan,Counselling Scheduled,22000,6,Delhi NCR
+LEAD-0615,2026-12-26,Justdial,Python Programming,Meera,Counselling Scheduled,35000,4,Other
+LEAD-0616,2026-10-25,Meta Ads,Python Programming,Kabir,Counselling Scheduled,35000,2,Haryana
+LEAD-0617,2026-11-14,Walk-in,Web Development,Diya,Counselling Completed,30000,4,Other
+LEAD-0618,2026-12-19,Website,Digital Marketing,Meera,Admitted,22000,5,Other
+LEAD-0619,2026-10-10,Meta Ads,Data Analytics,Rohan,Contacted,18000,6,Haryana
+LEAD-0620,2026-12-13,Meta Ads,Digital Marketing,Aarav,Not Interested,22000,2,Delhi NCR
+LEAD-0621,2026-12-02,Walk-in,Data Analytics,Meera,Counselling Scheduled,40000,5,Haryana
+LEAD-0622,2026-10-26,Walk-in,Data Analytics,Kabir,Admitted,40000,1,Other
+LEAD-0623,2026-12-11,Walk-in,Data Analytics,Kabir,Counselling Completed,22000,6,Other
+LEAD-0624,2026-09-10,Website,Web Development,Aarav,Follow-up,22000,1,Delhi NCR
+LEAD-0625,2026-10-24,Justdial,Python Programming,Rohan,New,18000,7,Delhi NCR
+LEAD-0626,2026-11-08,Referral,Web Development,Rohan,Admitted,25000,4,Delhi NCR
+LEAD-0627,2026-12-11,Google Ads,Digital Marketing,Aarav,Follow-up,30000,3,Uttar Pradesh
+LEAD-0628,2026-11-22,Meta Ads,Digital Marketing,Kabir,Admitted,35000,2,Delhi NCR
+LEAD-0629,2026-10-18,Justdial,Data Analytics,Aarav,New,35000,2,Other
+LEAD-0630,2026-11-18,Meta Ads,Digital Marketing,Diya,Counselling Completed,40000,1,Delhi NCR
+LEAD-0631,2026-11-07,Meta Ads,Business Analytics,Diya,Follow-up,35000,6,Delhi NCR
+LEAD-0632,2026-11-12,Referral,Web Development,Meera,Counselling Scheduled,35000,1,Delhi NCR
+LEAD-0633,2026-10-31,Justdial,Python Programming,Aarav,Counselling Scheduled,18000,5,Delhi NCR
+LEAD-0634,2026-10-06,Meta Ads,Data Analytics,Kabir,New,40000,1,Delhi NCR
+LEAD-0635,2026-11-10,Google Ads,Digital Marketing,Aarav,Admitted,30000,1,Uttar Pradesh
+LEAD-0636,2026-09-04,Meta Ads,Python Programming,Meera,Admitted,35000,2,Delhi NCR
+LEAD-0637,2026-11-02,Meta Ads,Data Analytics,Meera,Not Interested,22000,6,Delhi NCR
+LEAD-0638,2026-10-18,Justdial,Business Analytics,Meera,Contacted,40000,1,Haryana
+LEAD-0639,2026-09-05,Google Ads,Digital Marketing,Aarav,Contacted,22000,5,Uttar Pradesh
+LEAD-0640,2026-09-30,Meta Ads,Business Analytics,Kabir,Admitted,30000,5,Delhi NCR
+LEAD-0641,2026-11-30,Referral,Digital Marketing,Rohan,Counselling Completed,35000,2,Uttar Pradesh
+LEAD-0642,2026-11-19,Meta Ads,Data Analytics,Meera,Follow-up,25000,7,Delhi NCR
+LEAD-0643,2026-11-01,Walk-in,Data Analytics,Diya,Counselling Completed,40000,2,Uttar Pradesh
+LEAD-0644,2026-09-22,Google Ads,Data Analytics,Rohan,New,30000,3,Uttar Pradesh
+LEAD-0645,2026-10-12,Website,Web Development,Rohan,Admitted,22000,3,Haryana
+LEAD-0646,2026-12-23,Google Ads,Digital Marketing,Rohan,Admitted,40000,7,Other
+LEAD-0647,2026-10-28,Google Ads,Business Analytics,Aarav,Counselling Scheduled,35000,4,Haryana
+LEAD-0648,2026-12-27,Referral,Python Programming,Rohan,Counselling Scheduled,35000,7,Uttar Pradesh
+LEAD-0649,2026-10-03,Website,Data Analytics,Diya,Follow-up,35000,1,Other
+LEAD-0650,2026-10-07,Google Ads,Digital Marketing,Meera,Admitted,22000,3,Delhi NCR
